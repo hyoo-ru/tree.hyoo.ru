@@ -1,6 +1,6 @@
 {
   "name": "hyoo_tree_app",
-  "version": "0.0.20270101152951",
+  "version": "0.0.20270102141140",
   "exports": {
     "node": {
       "import": "./node.mjs",
